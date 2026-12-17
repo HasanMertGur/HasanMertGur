@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Hasan Mert Gür</h1>
-<h3 align="center">Computer Engineering Student @ Ankara University (GPA: 3.86) | Data Engineering · Machine Learning · Backend</h3>
+<h3 align="center">Computer Engineering Student @ Ankara University (GPA: 3.86) | Data Engineering · DevOps · Backend</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hasan-mert-g%C3%BCr" target="_blank">
@@ -45,6 +45,7 @@
   <a href="https://www.sqlite.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="45" height="45"/></a>
 
   <!-- Infrastructure & Tools -->
+  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/></a>
   <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/></a>
   <a href="https://www.cloudflare.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" width="45" height="45"/></a>
   <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" height="45"/></a>
